@@ -14,6 +14,12 @@ UI/UX.
 
 ------------------------------------------------------------------------
 
+
+## 📽️ App Video
+[Watch Project Video](./assets/video/project_overview.mp4)
+
+---
+
 ## 📌 App Overview
 
 Mini Lead Manager is a simple CRM-style Flutter application for managing
